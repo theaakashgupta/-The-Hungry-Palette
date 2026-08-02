@@ -1,0 +1,344 @@
+[
+  {
+    "_id": "1",
+    "name": "Margherita",
+    "category": "Pizza",
+    "price": 199,
+    "discountPrice": 179,
+    "description": "Delicious Margherita.",
+    "image": "/images/pizza/margherita.jpg",
+    "rating": 4.5,
+    "reviews": 101,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 310,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "2",
+    "name": "Farmhouse",
+    "category": "Pizza",
+    "price": 299,
+    "discountPrice": 269,
+    "description": "Delicious Farmhouse.",
+    "image": "/images/pizza/farmhouse.jpg",
+    "rating": 4.5,
+    "reviews": 102,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 320,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "3",
+    "name": "Paneer Tikka",
+    "category": "Pizza",
+    "price": 349,
+    "discountPrice": 314,
+    "description": "Delicious Paneer Tikka.",
+    "image": "/images/pizza/paneer-tikka.jpg",
+    "rating": 4.5,
+    "reviews": 103,
+    "veg": true,
+    "bestSeller": true,
+    "preparationTime": "20 min",
+    "calories": 330,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "4",
+    "name": "Veg Burger",
+    "category": "Burger",
+    "price": 99,
+    "discountPrice": 89,
+    "description": "Delicious Veg Burger.",
+    "image": "/images/burger/veg-burger.jpg",
+    "rating": 4.5,
+    "reviews": 104,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 340,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "5",
+    "name": "Chicken Burger",
+    "category": "Burger",
+    "price": 189,
+    "discountPrice": 170,
+    "description": "Delicious Chicken Burger.",
+    "image": "/images/burger/chicken-burger.jpg",
+    "rating": 4.5,
+    "reviews": 105,
+    "veg": false,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 350,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "6",
+    "name": "Cheese Burger",
+    "category": "Burger",
+    "price": 129,
+    "discountPrice": 116,
+    "description": "Delicious Cheese Burger.",
+    "image": "/images/burger/cheese-burger.jpg",
+    "rating": 4.5,
+    "reviews": 106,
+    "veg": true,
+    "bestSeller": true,
+    "preparationTime": "20 min",
+    "calories": 360,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "7",
+    "name": "White Sauce Pasta",
+    "category": "Pasta",
+    "price": 229,
+    "discountPrice": 206,
+    "description": "Delicious White Sauce Pasta.",
+    "image": "/images/pasta/white-sauce-pasta.jpg",
+    "rating": 4.5,
+    "reviews": 107,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 370,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "8",
+    "name": "Red Sauce Pasta",
+    "category": "Pasta",
+    "price": 219,
+    "discountPrice": 197,
+    "description": "Delicious Red Sauce Pasta.",
+    "image": "/images/pasta/red-sauce-pasta.jpg",
+    "rating": 4.5,
+    "reviews": 108,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 380,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "9",
+    "name": "Chicken Alfredo",
+    "category": "Pasta",
+    "price": 299,
+    "discountPrice": 269,
+    "description": "Delicious Chicken Alfredo.",
+    "image": "/images/pasta/chicken-alfredo.jpg",
+    "rating": 4.5,
+    "reviews": 109,
+    "veg": false,
+    "bestSeller": true,
+    "preparationTime": "20 min",
+    "calories": 390,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "10",
+    "name": "Cold Coffee",
+    "category": "Beverages",
+    "price": 149,
+    "discountPrice": 134,
+    "description": "Delicious Cold Coffee.",
+    "image": "/images/beverages/cold-coffee.jpg",
+    "rating": 4.5,
+    "reviews": 110,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 400,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "11",
+    "name": "Oreo Shake",
+    "category": "Beverages",
+    "price": 199,
+    "discountPrice": 179,
+    "description": "Delicious Oreo Shake.",
+    "image": "/images/beverages/oreo-shake.jpg",
+    "rating": 4.5,
+    "reviews": 111,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 410,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "12",
+    "name": "Lemon Soda",
+    "category": "Beverages",
+    "price": 89,
+    "discountPrice": 80,
+    "description": "Delicious Lemon Soda.",
+    "image": "/images/beverages/lemon-soda.jpg",
+    "rating": 4.5,
+    "reviews": 112,
+    "veg": true,
+    "bestSeller": true,
+    "preparationTime": "20 min",
+    "calories": 420,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "13",
+    "name": "Brownie",
+    "category": "Desserts",
+    "price": 149,
+    "discountPrice": 134,
+    "description": "Delicious Brownie.",
+    "image": "/images/desserts/brownie.jpg",
+    "rating": 4.5,
+    "reviews": 113,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 430,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "14",
+    "name": "Cheesecake",
+    "category": "Desserts",
+    "price": 229,
+    "discountPrice": 206,
+    "description": "Delicious Cheesecake.",
+    "image": "/images/desserts/cheesecake.jpg",
+    "rating": 4.5,
+    "reviews": 114,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 440,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "15",
+    "name": "Ice Cream Sundae",
+    "category": "Desserts",
+    "price": 199,
+    "discountPrice": 179,
+    "description": "Delicious Ice Cream Sundae.",
+    "image": "/images/desserts/ice-cream-sundae.jpg",
+    "rating": 4.5,
+    "reviews": 115,
+    "veg": true,
+    "bestSeller": true,
+    "preparationTime": "20 min",
+    "calories": 450,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "16",
+    "name": "Shahi Paneer",
+    "category": "Indian",
+    "price": 299,
+    "discountPrice": 269,
+    "description": "Delicious Shahi Paneer.",
+    "image": "/images/indian/shahi-paneer.jpg",
+    "rating": 4.5,
+    "reviews": 116,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 460,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "17",
+    "name": "Dal Makhani",
+    "category": "Indian",
+    "price": 249,
+    "discountPrice": 224,
+    "description": "Delicious Dal Makhani.",
+    "image": "/images/indian/dal-makhani.jpg",
+    "rating": 4.5,
+    "reviews": 117,
+    "veg": true,
+    "bestSeller": false,
+    "preparationTime": "20 min",
+    "calories": 470,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  },
+  {
+    "_id": "18",
+    "name": "Chicken Biryani",
+    "category": "Indian",
+    "price": 349,
+    "discountPrice": 314,
+    "description": "Delicious Chicken Biryani.",
+    "image": "/images/indian/chicken-biryani.jpg",
+    "rating": 4.5,
+    "reviews": 118,
+    "veg": false,
+    "bestSeller": true,
+    "preparationTime": "20 min",
+    "calories": 480,
+    "ingredients": [
+      "Fresh ingredients"
+    ],
+    "available": true
+  }
+]

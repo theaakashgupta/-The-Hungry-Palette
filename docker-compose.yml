@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tavola
+      POSTGRES_PASSWORD: tavola
+      POSTGRES_DB: tavola
+    ports:
+      # Host port 5433 (not the standard 5432) to avoid colliding with any
+      # PostgreSQL already installed natively on your machine. Only the
+      # container's internal port (the second number) matters to the app.
+      - "5433:5432"
+    volumes:
+      - tavola-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tavola"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - backend/.env
+    environment:
+      # Overrides backend/.env so the app always reaches Postgres via the
+      # Docker network (service name "postgres"), regardless of what's in
+      # your .env for local (non-Docker) development.
+      DATABASE_URL: postgresql://tavola:tavola@postgres:5432/tavola
+    ports:
+      - "3000:3000"
+
+volumes:
+  tavola-db-data:
